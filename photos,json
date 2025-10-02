@@ -1,0 +1,47 @@
+[
+    {
+        "id": 101,
+        "owner": 1,
+        "filename": "beach.jpg",
+        "title": "Sunny Beach",
+        "date": "2024-07-15T10:30:00",
+        "description": "A sunny beach during summer.",
+        "resolution": "1920x1080",
+        "albums": [201],
+        "tags": ["beach", "sun", "summer"]
+    },
+    {
+        "id": 102,
+        "owner": 2,
+        "filename": "mountain.png",
+        "title": "Snowy Peak",
+        "date": "2024-12-15T08:30:00",
+        "description": "A high mountain covered in snow.",
+        "resolution": "2560x1440",
+        "albums": [202],
+        "tags": ["mountain", "snow", "winter"]
+    },
+    {
+        "id": 103,
+        "owner": 1,
+        "filename": "river.jpg",
+        "title": "Flowing River",
+        "date": "2025-07-14T14:00:00",
+        "description": "A river flowing through the valley.",
+        "resolution": "1920x1080",
+        "albums": [203],
+        "tags": ["river", "valley", "water"]
+    },
+    {
+        "id": 104,
+        "owner": 2,
+        "filename": "forest.jpg",
+        "title": "Green Forest",
+        "date": "2025-05-22T09:15:00",
+        "description": "Dense forest with sunlight.",
+        "resolution": "3840x2160",
+        "albums": [204],
+        "tags": ["forest", "trees", "green"]
+    }
+]
+
